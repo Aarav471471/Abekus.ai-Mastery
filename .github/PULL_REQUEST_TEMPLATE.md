@@ -10,14 +10,20 @@
 
 References #NUMBER
 
+
 ## 🎯 Submission Type
 
 <!-- Select the applicable challenge. -->
 
 - [ ] Contributor Challenge (#1)
-- [ ] Daily DSA Challenge (#2)
-- [ ] Daily Development Challenge (#3)
-- [ ] Abekus Course Progress Challenge (#4)
+- [ ] Daily DSA Challenge (#28)
+- [ ] Daily Development Challenge (#29)
+- [ ] Abekus Course Progress Challenge (#30)
+  - [ ] 25% Course Completion (#31)
+  - [ ] 50% Course Completion (#32)
+  - [ ] 75% Course Completion (#33)
+  - [ ] 100% Course Completion (#34)
+
 
 ## 📝 Submission Details
 
@@ -25,13 +31,18 @@ References #NUMBER
 - **Task / Course Name:**
 - **Description of Completed Work:**
 
+
 ## 📊 Abekus Course Progress
 
 <!-- Fill this section only for course progress submissions. -->
 
 - **Course Name:**
+- **Course Link:**
 - **Current Completion Percentage:**
 - **Previously Rewarded Completion Percentage:**
+
+<!-- Both the direct course link and the progress screenshot are mandatory for course progress submissions. -->
+
 
 ## 📸 Proof of Completion
 

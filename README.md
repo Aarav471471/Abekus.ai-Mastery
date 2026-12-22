@@ -102,25 +102,27 @@ Organizers will review your submission and award points for verified completion.
 
 ---
 
+
 ## 🗂️ Challenge Directory
 
 Explore the available challenges and start contributing!
 
 | Challenge | Frequency | Reward |
 | :--- | :---: | :---: |
-| [Contributor Challenge](../../issues/1) | As announced | 10 Points |
-| [Daily DSA Challenge](../../issues/2) | Daily | See Issue |
-| [Daily Development Challenge](../../issues/3) | Daily | See Issue |
-| [Abekus Course Progress](../../issues/4) | Milestone-based | Up to 50 Points |
+| [Contributor Challenge](../../issues/1) | One-time | 10 Points |
+| [Daily DSA Challenge](../../issues/28) | Daily | 15 Points |
+| [Daily Development Challenge](../../issues/29) | Daily | 15 Points |
+| [Abekus Course Progress](../../issues/30) | Milestone-based | Up to 50 Points |
 
 All challenges are **open to all eligible participants**.
 No individual issue assignment is required.
 
-Please read the respective issue instructions before submitting your work.
+Please read the respective issue instructions before participating.
 
 **Daily challenge platform:** [OpenCode '26 League on Abekus](https://abekus.ai/public-leagues/opencode-26-league-december?platformRegistered=true)
 
 ---
+
 
 ## 🏆 Course Progress Rewards
 
