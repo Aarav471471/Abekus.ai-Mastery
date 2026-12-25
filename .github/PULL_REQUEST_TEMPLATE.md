@@ -40,6 +40,7 @@ References #NUMBER
 - **Course Link:**
 - **Current Completion Percentage:**
 - **Previously Rewarded Completion Percentage:**
+- **Course Completion Certificate (mandatory for 100% completion):**
 
 <!-- Both the direct course link and the progress screenshot are mandatory for course progress submissions. -->
 
